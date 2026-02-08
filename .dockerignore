@@ -1,0 +1,15 @@
+# Git
+.git
+.gitignore
+
+# Docs & misc
+README.md
+LICENSE
+
+# Tests
+*_test.go
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.log
